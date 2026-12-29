@@ -1,0 +1,101 @@
+[REV Robotics]
+
+Name: Control Hub
+Type: Control system
+Summary: The robot's main computer. It runs your code.
+Price: 375.00 USD
+Serial: ABC-1234
+Stl: files/part-name.stl
+Popular: yes
+Spec: Motor ports = 4
+Spec: Servo ports = 6
+
+Name: Expansion Hub
+Type: Control system
+Summary: Adds more motor, servo and sensor ports.
+Popular: yes
+Spec: Motor ports = 4
+Spec: Servo ports = 6
+
+Name: HD Hex Motor
+Type: Motors
+Summary: DC motor with a built-in encoder, used with a gearbox.
+Spec: Encoder, at motor = 28 counts per revolution
+
+Name: Core Hex Motor
+Type: Motors
+Summary: Compact geared motor for low-speed mechanisms.
+
+Name: Smart Robot Servo
+Type: Servos
+Summary: Programmable servo for claws, arms and other small movements.
+
+Name: Through Bore Encoder
+Type: Sensors
+Summary: Measures how far a shaft has turned.
+Popular: yes
+Spec: Resolution = 8192 counts per revolution
+
+Name: Color Sensor V3
+Type: Sensors
+Summary: Detects color and short-range distance.
+
+[goBILDA]
+
+Name: Yellow Jacket Planetary Gear Motor
+Type: Motors
+Summary: Geared motor with encoder, sold in many speeds.
+Popular: yes
+
+Name: Pinpoint Odometry Computer
+Type: Odometry
+Summary: Combines odometry pod readings to track robot position.
+Popular: yes
+
+Name: U-Channel
+Type: Structure
+Summary: Aluminum channel used to build frames and supports.
+Popular: yes
+
+Name: Mecanum Wheels
+Type: Wheels
+Summary: Angled rollers let the robot strafe sideways.
+Popular: yes
+
+[AndyMark]
+
+Name: NeveRest Gearmotor
+Type: Motors
+Summary: Geared DC motor with encoder.
+
+[Studica Robotics]
+
+Name: Maverick Gear Motor
+Type: Motors
+Summary: Geared DC motor with encoder.
+
+[TETRIX (Pitsco)]
+
+Name: TorqueNADO Motor
+Type: Motors
+Summary: Geared DC motor with encoder.
+
+[Other brands]
+
+Name: Axon MAX Servo
+Type: Servos
+Brand: Axon
+Summary: Strong, fast servo used on arms and intakes.
+Popular: yes
+
+Name: Limelight 3A
+Type: Vision
+Brand: Limelight
+Summary: Camera that processes vision, such as AprilTags, on board.
+Popular: yes
+
+Name: Optical Tracking Odometry Sensor
+Type: Odometry
+Brand: SparkFun
+Summary: Tracks robot movement by watching the floor.
+

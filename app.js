@@ -24,7 +24,7 @@ function render() {
   const found = all.filter(p => JSON.stringify(p).toLowerCase().includes(q));
   const groups = group(found).filter(([, l]) => l.length);
   $("#nav").innerHTML = groups.map(([c, l]) =>
-    `<details open><summary>${esc(c)}</summary>${l.map(p => `<a href="#${id(p)}">${esc(p.name)}</a>`).join("")}</details>`).join("");
+    `<details ${q || l.some(p => "#" + id(p) === location.hash) ? "open" : ""}><summary>${esc(c)}</summary>${l.map(p => `<a href="#${id(p)}">${esc(p.name)}</a>`).join("")}</details>`).join("");
   const p = !q && all.find(p => "#" + id(p) === location.hash);
   $("#page").innerHTML = p ? `${pic(p)}<h1>${esc(p.name)}</h1>
     <p>${esc([p.brand, p.type].filter(Boolean).join(" / "))}</p><p>${esc(p.summary || "")}</p>

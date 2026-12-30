@@ -2,8 +2,7 @@
 
 Open parts.txt
 
-Make edits then ctrl+s
-refresh local
+Make edits then ctrl+s, then refresh local
 
 ## To run on local:
 

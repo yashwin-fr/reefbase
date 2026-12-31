@@ -1,44 +1,1927 @@
 [REV Robotics]
 
+Name: Ultra 90 Degree Gearbox
+Type: Gearboxes
+Summary: Right-angle gearbox for changing the direction of rotary power transmission.
+Price: 45.00 USD
+Serial: REV-41-2080
+Stl: files/ultra-90-degree-gearbox.stl
+Popular: no
+Image: images/ultra-90-degree-gearbox.png
+Spec: 90-degree gearbox
+Use: Change motor output speed, torque, or direction.
+Tip: Verify the mounting pattern and output-shaft interface before installation.
+
+Name: REV USB PS4 Compatible Gamepad
+Type: Electronics
+Summary: USB gamepad used as a driver input device for robot control.
+Price: 26.00 USD
+Serial: REV-31-2983
+Stl: files/rev-usb-ps4-compatible-gamepad.stl
+Popular: no
+Image: images/rev-usb-ps4-compatible-gamepad.png
+Spec: USB connection
+Spec: PS4-compatible gamepad
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: 5mm Hex Bearing Block
+Type: Bearings & Mounts
+Summary: Bearing block that supports a 5mm hex shaft in a robot mechanism.
+Price: 4.50 USD
+Serial: REV-41-1683
+Stl: files/5mm-hex-bearing-block.stl
+Popular: no
+Image: images/5mm-hex-bearing-block.png
+Spec: For 5mm hex shaft
+Use: Support shafts and rotating components in robot mechanisms.
+Tip: Keep the shaft aligned and avoid forcing it through the bearing.
+
 Name: Control Hub
-Type: Control system
-Summary: The robot's main computer. It runs your code.
+Type: Electronics
+Summary: Robot controller that runs FTC robot code and connects motor, servo, and sensor devices.
 Price: 375.00 USD
-Serial: ABC-1234
-Stl: files/part-name.stl
+Serial: REV-31-1595
+Stl: files/control-hub.stl
 Popular: yes
-Spec: Motor ports = 4
-Spec: Servo ports = 6
+Image: images/control-hub.png
+Spec: REV Control Hub
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
 
-Name: Expansion Hub
-Type: Control system
-Summary: Adds more motor, servo and sensor ports.
+Name: Shaft Collars
+Type: Hardware
+Summary: Collars used to retain and position shafts or other rotating components.
+Price: 9.75 USD
+Serial: REV-41-1327-PK10 or REV-41-1629-PK10
+Stl: files/shaft-collars.stl
+Popular: no
+Image: images/shaft-collars.png
+Spec: Catalog listing has selectable options; verify the selected collar size and pack before assigning a SKU
+Use: Fasten, space, or secure robot components.
+Tip: Confirm thread size and length before fastening parts.
+
+Name: Polycarbonate Sheets
+Type: Materials
+Summary: Polycarbonate sheet stock for custom robot plates, guards, and mechanism parts.
+Price: 11.00-75.00 USD
+Serial: REV-41-3049-PK5, REV-41-7537, REV-21-3410
+Stl: files/polycarbonate-sheets.stl
+Popular: no
+Image: images/polycarbonate-sheets.png
+Spec: Material = clear polycarbonate; protective masking on both sides
+Spec: Options = 1mm, 400mm x 350mm sheets (5-pack); 2mm, 456mm x 296mm sheet with 8mm-grid holes; 3mm, 1194mm x 584mm sheet with 1/2in-grid holes
+Use: Fabricate custom robot parts or flexible mechanisms.
+Tip: Measure the required dimensions before cutting or machining.
+
+Name: JST Joiner Boards
+Type: Electronics
+Summary: Small connector boards used to join or distribute compatible JST wiring.
+Price: 6.00-9.75 USD
+Serial: REV-11-1277-PK4, REV-31-1429-PK4, REV-31-1388-PK4
+Stl: files/jst-joiner-boards.stl
+Popular: no
+Image: images/jst-joiner-boards.png
+Spec: Small connector boards for joining compatible extension cables
+Spec: Options = JST PH 6-pin, JST VH 2-pin, and JST PH 4-pin joiner boards; sold in 4-packs
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: USB-A to USB-C 2.0 Cables
+Type: Cables & Connectors
+Summary: USB cable for connecting compatible USB-A and USB-C devices.
+Price: 10.50-11.00 USD
+Serial: REV-11-1232 or REV-11-1231-PK5
+Stl: files/usb-a-to-usb-c-2-0-cables.stl
+Popular: no
+Image: images/usb-a-to-usb-c-2-0-cables.png
+Spec: USB-A male to USB-C 2.0 male cable; orange
+Spec: Options = 2m single cable and 0.5m 5-pack
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: UHMWPE Cords
+Type: Materials
+Summary: Low-stretch cord material for string-driven and linear-motion mechanisms.
+Price: 7.75-13.50 USD
+Serial: REV-41-1162 or REV-29-1244
+Stl: files/uhmwpe-cords.stl
+Popular: no
+Image: images/uhmwpe-cords.png
+Spec: Material = ultra-high-molecular-weight polyethylene (UHMWPE)
+Spec: Both listed cords are 10m long = 1.2mm cord is rated 300lb+; 3mm cord is rated 1500lb+
+Use: Fabricate custom robot parts or flexible mechanisms.
+Tip: Measure the required dimensions before cutting or machining.
+
+Name: XT30 Adapters
+Type: Cables & Connectors
+Summary: Adapter cables that connect compatible battery or power-system connectors to XT30.
+Price: 5.50-13.50 USD
+Serial: REV-31-1385-PK2 or REV-31-1382-PK2
+Stl: files/xt30-adapters.stl
+Popular: no
+Image: images/xt30-adapters.png
+Spec: Two adapter styles = Anderson Powerpole-to-female-XT30 and female Tamiya-to-female-XT30
+Spec: The listed adapters are approximately 8cm long
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: M3 Nuts
+Type: Hardware
+Summary: Metric M3 nuts for fastening REV DUO and other compatible robot components.
+Price: 6.00-8.75 USD
+Serial: REV-41-1126-PK100 or REV-41-1361-PK100
+Stl: files/m3-nuts.stl
+Popular: no
+Image: images/m3-nuts.png
+Spec: Thread = M3 x 0.5; zinc-plated steel; 100 per pack
+Spec: Options are plain M3 nuts and nylon-insert Nyloc nuts. REV notes Nyloc nuts do not fit the REV DUO 15mm extrusion channel
+Use: Fasten, space, or secure robot components.
+Tip: Confirm thread size and length before fastening parts.
+
+Name: 5.5mm Wrenches
+Type: Tools
+Summary: Wrenches sized for M3 hex hardware.
+Price: 11.00-14.75 USD
+Serial: REV-41-1374 or REV-49-1711
+Stl: files/5-5mm-wrenches.stl
+Popular: no
+Image: images/5-5mm-wrenches.png
+Spec: 5.5mm, chrome-vanadium steel; intended for M3 hardware
+Spec: Options = 12-point combination wrench and 12-point ratcheting combination wrench
+Use: Assemble, adjust, or fabricate robot components.
+Tip: Use the correctly sized tool and keep it aligned with the fastener.
+
+Name: 12V Slim Battery Accessories
+Type: Power
+Summary: Accessories for mounting or connecting the REV 12V Slim Battery.
+Price: 6.00-39.50 USD
+Serial: REV-41-1166-PK2 or REV-31-1299
+Stl: files/12v-slim-battery-accessories.stl
+Popular: no
+Image: images/12v-slim-battery-accessories.png
+Spec: Options include a 2-pack battery holder plate and a 12V battery charger
+Spec: Charger input = 100-240VAC, 50/60Hz; output uses an XT30 male connector. Do not connect the charger directly to a Control Hub or Expansion Hub
+Use: Supply, switch, or distribute electrical power to robot components.
+Tip: Verify voltage, polarity, and connector compatibility before connecting.
+
+Name: PWM Cables
+Type: Cables & Connectors
+Summary: PWM lead cables for connecting compatible servo or control signals.
+Price: 7.75-12.50 USD
+Serial: REV-11-1130-PK4 or REV-11-1131-PK2
+Stl: files/pwm-cables.stl
+Popular: no
+Image: images/pwm-cables.png
+Spec: 3-pin PWM cables with white, red, and black conductors; 22AWG
+Spec: Options = 36in (915mm) extension cables in a 4-pack and 12in (305mm) Y-cables in a 2-pack
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: Replacement Gear Set for Smart Robot Servo V2
+Type: Servos & Servo Accessories
+Summary: Replacement gear components for the Smart Robot Servo V2.
+Price: 13.50 USD
+Serial: REV-41-333X
+Stl: files/replacement-gear-set-for-smart-robot-servo-v2.stl
+Popular: no
+Image: images/replacement-gear-set-for-smart-robot-servo-v2.png
+Spec: Replacement all-steel gear set for Smart Robot Servo V2
+Spec: Variants = Balanced and UltraSpeed
+Use: Create controlled movement or adapt a servo output.
+Tip: Center the servo before attaching or aligning the output accessory.
+
+Name: Helical 550 Motor Pinion Gear - 12 Tooth - 2 Pack
+Type: Motion Components
+Summary: Replacement 12-tooth helical pinion gears for compatible 550-class motors.
+Price: 7.00 USD
+Serial: REV-41-2719-PK2
+Stl: files/helical-550-motor-pinion-gear-12-tooth-2-pack.stl
+Popular: no
+Image: images/helical-550-motor-pinion-gear-12-tooth-2-pack.png
+Spec: 12 teeth
+Spec: Helical gear
+Spec: Pack of 2
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: DUO Metal #25 Sprockets
+Type: Motion Components
+Summary: Metal sprockets that transfer motion through #25 roller chain.
+Price: 5.00-12.50 USD
+Serial: REV-41-1717 or REV-41-172X
+Stl: files/duo-metal-25-sprockets.stl
+Popular: no
+Image: images/duo-metal-25-sprockets.png
+Spec: For #25 roller chain; 6061 aluminum
+Spec: Tooth-count options = 15, 20, 26, 32, and 40
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: 15mm Extrusions
+Type: Structure
+Summary: REV DUO 15mm extrusion used as a modular structural frame member.
+Price: 6.00-29.75 USD
+Serial: REV-41-1093, REV-41-1586, REV-41-1587-PK4, REV-41-1568-PK2, REV-41-1431-PK2, REV-41-1432-PK4, REV-41-1430-PK2, REV-41-1017, REV-41-1569
+Stl: files/15mm-extrusions.stl
 Popular: yes
-Spec: Motor ports = 4
-Spec: Servo ports = 6
+Image: images/15mm-extrusions.png
+Spec: REV DUO structural extrusion; aluminum, with selectable lengths and anodized finishes
+Spec: The family includes 15mm x 15mm extrusion and 15mm x 30mm extrusion options
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
 
-Name: HD Hex Motor
-Type: Motors
-Summary: DC motor with a built-in encoder, used with a gearbox.
-Spec: Encoder, at motor = 28 counts per revolution
+Name: 45mm U Channels
+Type: Structure
+Summary: U-shaped structural channel for building robot frames and mechanisms.
+Price: 2.50-44.00 USD
+Serial: REV-41-174X or REV-41-175X
+Stl: files/45mm-u-channels.stl
+Popular: no
+Image: images/45mm-u-channels.png
+Spec: Profile = 45mm x 45mm; material: 6063-T6 aluminum
+Spec: Selectable lengths = 24mm, 56mm, 88mm, 152mm, 248mm, 312mm, 376mm, 408mm, 440mm, and 1m
+Spec: Extended Motion Pattern uses M3 hardware; bearing, shaft, motor, and servo mounting locations repeat along the channel
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
 
-Name: Core Hex Motor
-Type: Motors
-Summary: Compact geared motor for low-speed mechanisms.
+Name: 45mm x 15mm C Channels
+Type: Structure
+Summary: C-shaped structural channel for robot frames and mechanism supports.
+Price: 4.50-31.00 USD
+Serial: REV-41-176X or REV-41-177X
+Stl: files/45mm-x-15mm-c-channels.stl
+Popular: no
+Image: images/45mm-x-15mm-c-channels.png
+Spec: Profile = 45mm x 15mm; material: 6063 aluminum
+Spec: Selectable lengths = 88mm, 152mm, 248mm, 312mm, 376mm, 408mm, 440mm, and 1m
+Spec: Extended Motion Pattern and slots are designed for M3 hardware
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
 
-Name: Smart Robot Servo
+Name: UltraUSB Hub and Cables
+Type: Electronics
+Summary: USB hub and cable accessories for expanding or organizing USB connections.
+Price: 4.00-25.00 USD
+Serial: REV-31-1592 or REV-31-181X
+Stl: files/ultrausb-hub-and-cables.stl
+Popular: no
+Image: images/ultrausb-hub-and-cables.png
+Spec: USB 2.0 hub with two downstream USB-A ports and a configurable upstream port
+Spec: Nominal input = 5.0V; powered mode supports up to 500mA per downstream port
+Spec: Family includes the hub and replaceable upstream/power cables
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: 45mm Flat Plates
+Type: Structure
+Summary: Flat structural plates for mounting and reinforcing robot assemblies.
+Price: 2.50-12.50 USD
+Serial: REV-41-178X or REV-41-179X
+Stl: files/45mm-flat-plates.stl
+Popular: no
+Image: images/45mm-flat-plates.png
+Spec: Material = 5052 aluminum; width: 45mm
+Spec: Lengths = 24mm, 88mm, 216mm, 280mm, 376mm, and 440mm
+Spec: Extended Motion Pattern supports M3 hardware
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: 15mm Corner Brackets
+Type: Structure
+Summary: Corner brackets for joining REV DUO 15mm extrusion members.
+Price: 6.00-12.50 USD
+Serial: REV-41-132X-PK8, REV-41-1688-PK4, REV-41-1479-PK8
+Stl: files/15mm-corner-brackets.stl
+Popular: no
+Image: images/15mm-corner-brackets.png
+Spec: Family includes plastic inside/lap corner brackets and metal inside-corner brackets
+Spec: Plastic options use Nylon (PA66); metal options are aluminum. Mounting patterns use M3 hardware and an 8mm grid
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: 15mm Pillow Blocks
+Type: Bearings & Mounts
+Summary: Bearing supports for mounting rotating shafts to REV DUO 15mm structures.
+Price: 5.00-7.75 USD
+Serial: REV-41-1316-PK4 or REV-41-1317-PK8
+Stl: files/15mm-pillow-blocks.stl
+Popular: no
+Image: images/15mm-pillow-blocks.png
+Spec: Nylon (PA66) brackets for the REV DUO 15mm extrusion system
+Spec: Options = hex pillow block for 5mm hex shaft, and bearing pillow block for a 9mm-OD through-bore bearing
+Use: Support shafts and rotating components in robot mechanisms.
+Tip: Keep the shaft aligned and avoid forcing it through the bearing.
+
+Name: M3 Nut Strips
+Type: Hardware
+Summary: Strips containing M3 threaded mounting points for convenient fastening.
+Price: 2.50-5.50 USD
+Serial: REV-41-173X
+Stl: files/m3-nut-strips.stl
+Popular: no
+Image: images/m3-nut-strips.png
+Spec: Material = 6063 aluminum; M3 x 0.5 threaded mounting points
+Spec: Options = 32mm, 40mm, 56mm, and 136mm lengths; 8mm wide x 8mm high
+Use: Fasten, space, or secure robot components.
+Tip: Confirm thread size and length before fastening parts.
+
+Name: WERA Hex-Plus L-Keys
+Type: Tools
+Summary: Hex keys for tightening and loosening compatible hex-socket fasteners.
+Price: 6.00 USD
+Serial: N/A
+Stl: files/wera-hex-plus-l-keys.stl
+Popular: no
+Image: images/wera-hex-plus-l-keys.png
+Spec: Three selectable sizes = 1.5mm (90mm x 14mm), 2.0mm (101mm x 16mm), and 2.5mm (112mm x 19mm)
+Spec: Steel L-keys with WERA Hex-Plus profile and ball ends on the long arms; REV lists no SKU for the selectable size options
+Use: Assemble, adjust, or fabricate robot components.
+Tip: Use the correctly sized tool and keep it aligned with the fastener.
+
+Name: Smart Robot Servos V2
 Type: Servos
-Summary: Programmable servo for claws, arms and other small movements.
-
-Name: Through Bore Encoder
-Type: Sensors
-Summary: Measures how far a shaft has turned.
+Summary: Programmable positional servos for actuating robot mechanisms.
+Price: 32.50 USD
+Serial: REV-41-333X
+Stl: files/smart-robot-servos-v2.stl
 Popular: yes
-Spec: Resolution = 8192 counts per revolution
+Image: images/smart-robot-servos-v2.png
+Spec: Metal-geared programmable positional/continuous-rotation servo with 25T output spline
+Spec: Operating voltage = 4.8-7.4V; default range 270 degrees, programmable maximum 280 degrees
+Spec: Balanced = 13.5kg-cm at 6V and 16.7kg-cm at 7.4V. UltraSpeed: 0.043s/60 degrees at 6V and 0.035s/60 degrees at 7.4V
+Use: Create controlled angular or continuous-rotation movement.
+Tip: Center the servo before installing its horn or linkage.
+
+Name: GT2 3mm Pitch Belts
+Type: Motion Components
+Summary: Timing belts for transmitting motion between compatible GT2 pulleys.
+Price: 5.00-12.50 USD
+Serial: REV-41-179X or REV-41-180X
+Stl: files/gt2-3mm-pitch-belts.stl
+Popular: no
+Image: images/gt2-3mm-pitch-belts.png
+Spec: GT2 timing belts compatible with REV DUO and ION pulleys
+Spec: Pitch = 3mm; width: 9mm. Tooth-count options: 55, 85, 105, 120, 145, 184, 210, and 270
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: 9-Axis IMU
+Type: Sensors
+Summary: Inertial measurement unit for sensing robot orientation and motion.
+Price: 38.00 USD
+Serial: REV-31-3332
+Stl: files/9-axis-imu.stl
+Popular: no
+Image: images/9-axis-imu.png
+Spec: Bosch BNO055 sensor
+Spec: 9-axis IMU
+Use: Measure the robot environment or detect a mechanism state.
+Tip: Mount securely and test sensor readings before finalizing placement.
+
+Name: MAXComposite Sheets
+Type: Materials
+Summary: Composite sheet material for lightweight robot structures and custom plates.
+Price: 150.00-225.00 USD
+Serial: REV-21-3098 or REV-21-3095
+Stl: files/maxcomposite-sheets.stl
+Popular: no
+Image: images/maxcomposite-sheets.png
+Spec: Material = self-reinforced polypropylene (SRPP); sheet size: 1194mm x 584mm
+Spec: Thickness options = 2.5mm and 5.1mm; REV describes the material as approximately 25% lighter than polycarbonate
+Use: Fabricate custom robot parts or flexible mechanisms.
+Tip: Measure the required dimensions before cutting or machining.
+
+Name: Servo Hub
+Type: Electronics
+Summary: Controller interface for operating multiple compatible servos.
+Price: 90.00 USD
+Serial: REV-11-1855
+Stl: files/servo-hub.stl
+Popular: no
+Image: images/servo-hub.png
+Spec: Controls up to six servos over one communication interface
+Spec: Compatible with REV ION and REV DUO systems
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: DUO Flap Wheels
+Type: Wheels
+Summary: Flexible flap wheels for collecting irregular game pieces in an intake.
+Price: 17.50 USD
+Serial: REV-41-270X-PK4
+Stl: files/duo-flap-wheels.stl
+Popular: no
+Image: images/duo-flap-wheels.png
+Spec: 5mm hex bore; polypropylene and TPR construction; sold in 4-packs
+Spec: Soft = 30A/light gray; Medium: 40A/dark gray; Hard: 60A/black. Flaps can be cut to length with scissors
+Use: Provide traction or controlled movement for the robot.
+Tip: Check the wheel bore and mounting hardware against the axle.
+
+Name: "#25 Chain Turnbuckle"
+Type: Motion Components
+Summary: Adjustable turnbuckle used to tension or adjust a #25 chain run.
+Price: 11.00 USD
+Serial: REV-21-2617
+Stl: files/25-chain-turnbuckle.stl
+Popular: no
+Image: images/25-chain-turnbuckle.png
+Spec: For #25 chain systems
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: Rounded UltraHex Shaft - 36in Long
+Type: Motion Components
+Summary: Long rounded UltraHex shaft stock for transmitting rotation through compatible hex interfaces.
+Price: 13.00 USD
+Serial: REV-41-3205
+Stl: files/rounded-ultrahex-shaft-36in-long.stl
+Popular: no
+Image: images/rounded-ultrahex-shaft-36in-long.png
+Spec: 36in length
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: M3 Nylon Unthreaded Spacers
+Type: Hardware
+Summary: Nylon spacers for maintaining separation between mounted robot components.
+Price: 3.25 USD
+Serial: REV-41-288X-PK50
+Stl: files/m3-nylon-unthreaded-spacers.stl
+Popular: no
+Image: images/m3-nylon-unthreaded-spacers.png
+Spec: Nylon unthreaded spacers compatible with M3 bolts in the REV DUO system
+Spec: Length options = 2mm, 3mm, and 4mm; 50 per pack
+Use: Fasten, space, or secure robot components.
+Tip: Confirm thread size and length before fastening parts.
+
+Name: M3 Stainless Steel Washer - 100 Pack
+Type: Hardware
+Summary: Stainless steel washers for M3 fastener assemblies.
+Price: 6.50 USD
+Serial: REV-41-2886-PK100
+Stl: files/m3-stainless-steel-washer-100-pack.stl
+Popular: no
+Image: images/m3-stainless-steel-washer-100-pack.png
+Spec: M3 washer
+Spec: Pack of 100
+Spec: Stainless steel
+Use: Fasten, space, or secure robot components.
+Tip: Confirm thread size and length before fastening parts.
+
+Name: 5mm Hex Shafts
+Type: Motion Components
+Summary: Hexagonal shafts for driving wheels, gears, sprockets, and other motion components.
+Price: 12.50-23.25 USD
+Serial: REV-41-134X-PK4 or REV-41-1362-PK4
+Stl: files/5mm-hex-shafts.stl
+Popular: yes
+Image: images/5mm-hex-shafts.png
+Spec: Material = SUS303 stainless steel; 5mm hex profile
+Spec: Length options = 75mm, 90mm, 135mm, and 400mm; listed as 4-packs
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: DUO Omni Wheels
+Type: Wheels
+Summary: Omni-directional wheels that allow lateral movement when used in a suitable drivetrain.
+Price: 27.00-31.00 USD
+Serial: REV-41-1160-PK2 or REV-41-1190-PK2
+Stl: files/duo-omni-wheels.stl
+Popular: no
+Image: images/duo-omni-wheels.png
+Spec: REV DUO-compatible omni wheels with passive rollers oriented 90 degrees to the powered direction
+Spec: Options = 60mm and 90mm diameter; nylon (PA66) hubs, TPU rollers, 15mm thickness, M3-clearance holes on an 8mm pattern
+Use: Provide traction or controlled movement for the robot.
+Tip: Check the wheel bore and mounting hardware against the axle.
+
+Name: DUO Traction Wheels
+Type: Wheels
+Summary: Traction wheels for driving the robot against the field surface.
+Price: 12.50-20.00 USD
+Serial: REV-41-1353-PK4, REV-41-1350-PK4, REV-41-1354-PK2
+Stl: files/duo-traction-wheels.stl
+Popular: no
+Image: images/duo-traction-wheels.png
+Spec: REV DUO-compatible traction wheels for drivetrain use
+Spec: Diameter options = 30mm, 60mm, and 90mm
+Use: Provide traction or controlled movement for the robot.
+Tip: Check the wheel bore and mounting hardware against the axle.
+
+Name: DUO Round Belt Pulleys
+Type: Motion Components
+Summary: Pulleys for transmitting motion with compatible round belts.
+Price: 8.75-11.00 USD
+Serial: REV-41-134X-PK4 or REV-41-1346-PK2
+Stl: files/duo-round-belt-pulleys.stl
+Popular: no
+Image: images/duo-round-belt-pulleys.png
+Spec: REV DUO-compatible pulleys for polyurethane hollow round belting
+Spec: Diameter options = 30mm, 60mm, and 90mm
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: Through Bore Bearings
+Type: Bearings & Mounts
+Summary: Bearings that support shafts while allowing a shaft or compatible component to pass through the center.
+Price: 5.00-7.75 USD
+Serial: REV-41-132X-PK12
+Stl: files/through-bore-bearings.stl
+Popular: no
+Image: images/through-bore-bearings.png
+Spec: REV DUO-compatible low-friction supports for 5mm hex shafts
+Spec: Acetal (Delrin/POM); 9mm bearing-surface OD, 5mm hex ID, 3mm bearing-surface width; short and long versions
+Use: Support shafts and rotating components in robot mechanisms.
+Tip: Keep the shaft aligned and avoid forcing it through the bearing.
+
+Name: 5mm Hex Spacers
+Type: Hardware
+Summary: Hexagonal spacers for positioning components along 5mm hex shafts.
+Price: 6.00-7.75 USD
+Serial: REV-41-1323-PK12, REV-41-1324-PK16, REV-41-1325-PK28
+Stl: files/5mm-hex-spacers.stl
+Popular: no
+Image: images/5mm-hex-spacers.png
+Spec: Acetal (Delrin/POM) spacers for positioning gears, sprockets, and wheels along 5mm hex shafts
+Spec: 8mm outside diameter; 5mm hex inside profile; length options = 1.5mm, 3mm, and 15mm
+Use: Fasten, space, or secure robot components.
+Tip: Confirm thread size and length before fastening parts.
+
+Name: 5mm Metal Hex Bore Gears
+Type: Motion Components
+Summary: Metal gears with a 5mm hex bore for transmitting torque from a hex shaft.
+Price: 9.75-10.00 USD
+Serial: REV-41-166X-PK2
+Stl: files/5mm-metal-hex-bore-gears.stl
+Popular: no
+Image: images/5mm-metal-hex-bore-gears.png
+Spec: REV DUO-compatible 5mm hex-bore metal gears for high-load applications
+Spec: Sintered steel; module 0.8; 20-degree pressure angle; 5mm thickness; listed options are 12-tooth and 28-tooth
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: 5mm Plastic Hex Bore Gears
+Type: Motion Components
+Summary: Plastic gears with a 5mm hex bore for lightweight motion systems.
+Price: 5.00-8.75 USD
+Serial: REV-41-1331-PK8, REV-41-1332-PK4, REV-41-1333-PK2, REV-41-1334-PK4, REV-41-1335-PK4, REV-41-1336-PK4, REV-41-1337-PK2
+Stl: files/5mm-plastic-hex-bore-gears.stl
+Popular: no
+Image: images/5mm-plastic-hex-bore-gears.png
+Spec: REV DUO-compatible gears for 5mm hex shafts
+Spec: Acetal (Delrin/POM); module 0.75; 20-degree pressure angle; 15mm thickness; tooth counts vary by selected gear
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: UltraPlanetary Brackets
+Type: Structure
+Summary: Mounting brackets for the REV UltraPlanetary gearbox system.
+Price: 7.75 USD
+Serial: REV-41-162X
+Stl: files/ultraplanetary-brackets.stl
+Popular: no
+Image: images/ultraplanetary-brackets.png
+Spec: Mounting brackets for REV UltraPlanetary gearboxes
+Spec: Material = 5052 aluminum; options include outside, bent, flat, and long-reach brackets
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: DUO Plastic #25 Sprockets
+Type: Motion Components
+Summary: Plastic sprockets for transferring motion through #25 roller chain.
+Price: 5.00-8.75 USD
+Serial: REV-41-1338-PK4, REV-41-1339-PK4, REV-41-1340-PK4, REV-41-1342-PK4, REV-41-1343-PK2, REV-41-1341-PK2
+Stl: files/duo-plastic-25-sprockets.stl
+Popular: no
+Image: images/duo-plastic-25-sprockets.png
+Spec: REV DUO-compatible plastic sprockets for #25 chain and 5mm hex shafts
+Spec: Acetal (Delrin/POM); 15mm thickness; mounting holes on an 8mm pattern for applicable sizes
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: 15mm Metal Motion Brackets
+Type: Structure
+Summary: Metal brackets for mounting moving components to the REV DUO 15mm system.
+Price: 5.50-6.00 USD
+Serial: REV-41-1433-PK4, REV-41-1563-PK4, REV-41-1564-PK4, REV-41-1566-PK4, REV-41-1567-PK4, REV-41-1475-PK4, REV-41-1681-PK4, REV-41-1682-PK4, REV-41-1484-PK4, REV-41-1485-PK4, REV-41-1486-PK4, REV-41-1487-PK4
+Stl: files/15mm-metal-motion-brackets.stl
+Popular: no
+Image: images/15mm-metal-motion-brackets.png
+Spec: Metal motor and servo mounting brackets for REV DUO 15mm extrusion
+Spec: Options include bent/flat motor brackets and multiple servo bracket configurations; aluminum construction
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: 15mm Metal Brackets
+Type: Structure
+Summary: Metal brackets for joining and mounting parts on the REV DUO 15mm system.
+Price: 12.50 USD
+Serial: REV-41-147X-PK8 or REV-41-148X-PK8
+Stl: files/15mm-metal-brackets.stl
+Popular: no
+Image: images/15mm-metal-brackets.png
+Spec: REV DUO-compatible 6061 aluminum brackets; 2mm thick
+Spec: 3.4mm mounting holes on an 8mm grid; options include 30, 45, 60, and 90-degree, variable-angle, cross, and T brackets
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: 15mm Plastic Motion Brackets
+Type: Structure
+Summary: Plastic brackets for mounting and aligning motion components on 15mm extrusion.
+Price: 4.00-6.00 USD
+Serial: REV-41-1303-PK8, REV-41-1304-PK8, REV-41-1313-PK4, REV-41-1315-PK4, REV-41-1319-PK2
+Stl: files/15mm-plastic-motion-brackets.stl
+Popular: no
+Image: images/15mm-plastic-motion-brackets.png
+Spec: Nylon (PA66) motion brackets for REV DUO 15mm extrusion
+Spec: Alignment ribs seat in the extrusion channel; options include rod-end, motion, indexable, gearbox, and servo brackets
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: 15mm Plastic Brackets
+Type: Structure
+Summary: Plastic joining brackets for REV DUO 15mm structures.
+Price: 5.00-6.00 USD
+Serial: REV-41-130X-PK8 or REV-41-1310-PK8, REV-41-1311-PK6, REV-41-1312-PK6, REV-41-1318-PK4
+Stl: files/15mm-plastic-brackets.stl
+Popular: no
+Image: images/15mm-plastic-brackets.png
+Spec: Nylon (PA66), 3mm thick; M3-clearance holes on an 8mm grid
+Spec: Options include 30, 45, 60, 90, 120, 135, and 150-degree brackets plus a variable-angle bracket
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: DUO Compliant Wheels
+Type: Wheels
+Summary: Compliant wheels that deform to help grip or intake game pieces.
+Price: 19.50 USD
+Serial: REV-41-203X-PK4
+Stl: files/duo-compliant-wheels.stl
+Popular: no
+Image: images/duo-compliant-wheels.png
+Spec: Diameter = 2in (50.8mm); width: 0.5in (12.7mm); 5mm hex bore
+Spec: Polypropylene hub with thermoplastic-rubber tread; Medium is 40A gray and Soft is 30A light gray; REV lists a 5,500 RPM rating
+Use: Provide traction or controlled movement for the robot.
+Tip: Check the wheel bore and mounting hardware against the axle.
+
+Name: DUO Grip Wheels
+Type: Wheels
+Summary: High-traction wheels for robot drive or mechanism applications.
+Price: 13.00 USD
+Serial: REV-41-2149-PK4 or REV-41-2150-PK4
+Stl: files/duo-grip-wheels.stl
+Popular: no
+Image: images/duo-grip-wheels.png
+Spec: Diameter = 1in (25.4mm); width: 0.5in (12.7mm); molded 5mm hex hub
+Spec: Polypropylene hub with thermoplastic-rubber tread; Soft is 30A light gray and Medium is 40A gray; REV lists a 5,500 RPM rating
+Use: Provide traction or controlled movement for the robot.
+Tip: Check the wheel bore and mounting hardware against the axle.
+
+Name: Driver Hub Battery
+Type: Power
+Summary: Replacement battery for the REV Driver Hub.
+Price: 21.75 USD
+Serial: REV-31-1876
+Stl: files/driver-hub-battery.stl
+Popular: no
+Image: images/driver-hub-battery.png
+Spec: 5040mAh lithium-ion battery
+Use: Supply, switch, or distribute electrical power to robot components.
+Tip: Verify voltage, polarity, and connector compatibility before connecting.
+
+Name: Driver Hub
+Type: Electronics
+Summary: Handheld Android-based driver station used to operate an FTC robot.
+Price: 275.00 USD
+Serial: REV-31-1596
+Stl: files/driver-hub.stl
+Popular: yes
+Image: images/driver-hub.png
+Spec: Android operating system
+Spec: Designed to interface with the Control Hub
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: 550 Motor Pinions
+Type: Motion Components
+Summary: Pinion gears for attaching compatible gears to 550-class motor shafts.
+Price: 8.75-11.00 USD
+Serial: REV-21-1908, REV-41-1660-PK2, REV-41-1608-PK2
+Stl: files/550-motor-pinions.stl
+Popular: no
+Image: images/550-motor-pinions.png
+Spec: Pinions for 550-class motor shafts; press-fit onto 0.125in output shafts
+Spec: Variants use 32DP gears, GT2 3mm timing belts, the UltraPlanetary gearbox, or compatible HD Hex spur gearboxes; check the selected profile before use
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: Digital LED Indicator - Red/Green - 4 Pack
+Type: Electronics
+Summary: Small LED indicators for communicating robot status.
+Price: 14.75 USD
+Serial: REV-31-2010-PK4
+Stl: files/digital-led-indicator-red-green-4-pack.stl
+Popular: no
+Image: images/digital-led-indicator-red-green-4-pack.png
+Spec: Pack of 4
+Spec: Red/green indicator; product description notes tri-color red/green/amber output
+Spec: Active-low control
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: USB Female A to Micro USB Adapter - Orange
+Type: Cables & Connectors
+Summary: Adapter for connecting a Micro-USB device to a USB-A cable or port.
+Price: 7.75 USD
+Serial: REV-31-1807
+Stl: files/usb-female-a-to-micro-usb-adapter-orange.stl
+Popular: no
+Image: images/usb-female-a-to-micro-usb-adapter-orange.png
+Spec: USB-A female to Micro-USB adapter
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: Aluminum Servo Horn V2
+Type: Servos & Servo Accessories
+Summary: Aluminum servo horn for attaching a linkage or mechanism to a compatible servo output.
+Price: 7.75 USD
+Serial: REV-41-1828
+Stl: files/aluminum-servo-horn-v2.stl
+Popular: no
+Image: images/aluminum-servo-horn-v2.png
+Spec: Version 2
+Spec: Aluminum
+Use: Create controlled movement or adapt a servo output.
+Tip: Center the servo before attaching or aligning the output accessory.
+
+Name: Storage Tote - Orange
+Type: Storage & Organization
+Summary: Storage tote for transporting and organizing robot parts.
+Price: 29.75 USD
+Serial: REV-41-1215
+Stl: files/storage-tote-orange.stl
+Popular: no
+Image: images/storage-tote-orange.png
+Spec: Orange
+Use: Store and organize robot components.
+Tip: Label compartments to keep small parts easy to identify.
+
+Name: M3 x 8mm T-Slot Screw - 25 Pack
+Type: Hardware
+Summary: T-slot screws for fastening components into compatible REV extrusion slots.
+Price: 9.25 USD
+Serial: REV-41-1907-PK25
+Stl: files/m3-x-8mm-t-slot-screw-25-pack.stl
+Popular: no
+Image: images/m3-x-8mm-t-slot-screw-25-pack.png
+Spec: M3 x 8mm
+Spec: Pack of 25
+Use: Fasten, space, or secure robot components.
+Tip: Confirm thread size and length before fastening parts.
+
+Name: Motion Pattern Spacer - 8 Pack
+Type: Hardware
+Summary: Spacers for creating a motion-pattern mounting interface.
+Price: 5.50 USD
+Serial: REV-41-1846-PK8
+Stl: files/motion-pattern-spacer-8-pack.stl
+Popular: no
+Image: images/motion-pattern-spacer-8-pack.png
+Spec: Pack of 8
+Use: Fasten, space, or secure robot components.
+Tip: Confirm thread size and length before fastening parts.
+
+Name: JST PH 6-pin to JST PH 4-pin Encoder Adapter Cable - 50cm
+Type: Cables & Connectors
+Summary: Adapter cable connecting a 6-pin JST PH connector to a 4-pin JST PH connector.
+Price: 4.50 USD
+Serial: REV-31-1815
+Stl: files/jst-ph-6-pin-to-jst-ph-4-pin-encoder-adapter-cable-50cm.stl
+Popular: no
+Image: images/jst-ph-6-pin-to-jst-ph-4-pin-encoder-adapter-cable-50cm.png
+Spec: JST PH 6-pin to 4-pin
+Spec: 50cm length
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
 
 Name: Color Sensor V3
 Type: Sensors
-Summary: Detects color and short-range distance.
+Summary: Color sensor for detecting color and reflected light from nearby objects or surfaces.
+Price: 20.75 USD
+Serial: REV-31-1557
+Stl: files/color-sensor-v3.stl
+Popular: yes
+Image: images/color-sensor-v3.png
+Spec: Version 3
+Use: Measure the robot environment or detect a mechanism state.
+Tip: Mount securely and test sensor readings before finalizing placement.
+
+Name: UltraPlanetary Hardware Pack
+Type: Hardware
+Summary: Replacement and assembly hardware for the REV UltraPlanetary gearbox system.
+Price: 7.75 USD
+Serial: REV-41-1609
+Stl: files/ultraplanetary-hardware-pack.stl
+Popular: no
+Image: images/ultraplanetary-hardware-pack.png
+Spec: For UltraPlanetary gearbox assembly
+Use: Fasten, space, or secure robot components.
+Tip: Confirm thread size and length before fastening parts.
+
+Name: UltraPlanetary Cartridge - 5:1
+Type: Gearboxes
+Summary: 5:1 reduction cartridge for the REV UltraPlanetary modular gearbox.
+Price: 12.50 USD
+Serial: REV-41-1603
+Stl: files/ultraplanetary-cartridge-5-1.stl
+Popular: no
+Image: images/ultraplanetary-cartridge-5-1.png
+Spec: Gear reduction = 5:1
+Use: Change motor output speed, torque, or direction.
+Tip: Verify the mounting pattern and output-shaft interface before installation.
+
+Name: UltraPlanetary Cartridge - 4:1
+Type: Gearboxes
+Summary: 4:1 reduction cartridge for the REV UltraPlanetary modular gearbox.
+Price: 12.50 USD
+Serial: REV-41-1602
+Stl: files/ultraplanetary-cartridge-4-1.stl
+Popular: no
+Image: images/ultraplanetary-cartridge-4-1.png
+Spec: Gear reduction = 4:1
+Use: Change motor output speed, torque, or direction.
+Tip: Verify the mounting pattern and output-shaft interface before installation.
+
+Name: UltraPlanetary Cartridge - 3:1
+Type: Gearboxes
+Summary: 3:1 reduction cartridge for the REV UltraPlanetary modular gearbox.
+Price: 12.50 USD
+Serial: REV-41-1601
+Stl: files/ultraplanetary-cartridge-3-1.stl
+Popular: no
+Image: images/ultraplanetary-cartridge-3-1.png
+Spec: Gear reduction = 3:1
+Use: Change motor output speed, torque, or direction.
+Tip: Verify the mounting pattern and output-shaft interface before installation.
+
+Name: DUO Mecanum Wheel Set
+Type: Wheels
+Summary: Set of mecanum wheels for building an omnidirectional drivetrain.
+Price: 160.00 USD
+Serial: REV-45-1655
+Stl: files/duo-mecanum-wheel-set.stl
+Popular: yes
+Image: images/duo-mecanum-wheel-set.png
+Spec: Mecanum wheel set
+Use: Provide traction or controlled movement for the robot.
+Tip: Check the wheel bore and mounting hardware against the axle.
+
+Name: Ferrite Cable Clip - 4 Pack
+Type: Cables & Connectors
+Summary: Ferrite clip-on components for reducing electromagnetic interference on cables.
+Price: 5.00 USD
+Serial: REV-39-1224-PK4
+Stl: files/ferrite-cable-clip-4-pack.stl
+Popular: no
+Image: images/ferrite-cable-clip-4-pack.png
+Spec: Pack of 4
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: JST PH 3-pin Communication Cables
+Type: Cables & Connectors
+Summary: Three-pin JST PH cables for compatible REV communication connections.
+Price: 5.00-7.75 USD
+Serial: REV-31-1417-PK2, REV-31-1418-PK2, REV-31-1565-PK2
+Stl: files/jst-ph-3-pin-communication-cables.stl
+Popular: no
+Image: images/jst-ph-3-pin-communication-cables.png
+Spec: Keyed, locking 3-pin JST PH cables used for RS485 daisy-chain and UART connections
+Spec: Length options = 30cm, 50cm, and 100cm; sold in 2-packs
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: Resistive Grounding Strap
+Type: Electronics
+Summary: Grounding strap with an integrated resistor for supported wiring setups.
+Price: 5.50 USD
+Serial: REV-31-1269
+Stl: files/resistive-grounding-strap.stl
+Popular: no
+Image: images/resistive-grounding-strap.png
+Spec: Integrated 470 ohm resistor
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: 70 Tooth Metal Gear
+Type: Motion Components
+Summary: Metal gear for building gear-driven motion systems.
+Price: 12.50 USD
+Serial: REV-41-1662
+Stl: files/70-tooth-metal-gear.stl
+Popular: no
+Image: images/70-tooth-metal-gear.png
+Spec: 70 teeth
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: 42 Tooth Metal Gear
+Type: Motion Components
+Summary: Metal gear for building gear-driven motion systems.
+Price: 10.00 USD
+Serial: REV-41-1664
+Stl: files/42-tooth-metal-gear.stl
+Popular: no
+Image: images/42-tooth-metal-gear.png
+Spec: 42 teeth
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: "#25 Chain Tool"
+Type: Tools
+Summary: Tool for assembling, separating, or servicing compatible #25 roller chain.
+Price: 37.50 USD
+Serial: REV-42-1442
+Stl: files/25-chain-tool.stl
+Popular: no
+Image: images/25-chain-tool.png
+Spec: For #25 chain
+Use: Assemble, adjust, or fabricate robot components.
+Tip: Use the correctly sized tool and keep it aligned with the fastener.
+
+Name: 15mm Corner Cube - 8 Pack
+Type: Structure
+Summary: Corner cubes for joining multiple members of the REV DUO 15mm system.
+Price: 18.50 USD
+Serial: REV-41-1562-PK8
+Stl: files/15mm-corner-cube-8-pack.stl
+Popular: no
+Image: images/15mm-corner-cube-8-pack.png
+Spec: Pack of 8
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: USB Retention Mount and Cable
+Type: Cables & Connectors
+Summary: Mount and cable that help secure a USB connection between the Expansion Hub and robot controller phone.
+Price: 13.50 USD
+Serial: REV-41-1214
+Stl: files/usb-retention-mount-and-cable.stl
+Popular: no
+Image: images/usb-retention-mount-and-cable.png
+Spec: Includes a right-angle USB cable
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: XT30 Power Distribution Block
+Type: Power
+Summary: Distribution block for connecting multiple XT30-powered devices to a robot battery.
+Price: 14.75 USD
+Serial: REV-31-1293
+Stl: files/xt30-power-distribution-block.stl
+Popular: no
+Image: images/xt30-power-distribution-block.png
+Spec: XT30 connections
+Use: Supply, switch, or distribute electrical power to robot components.
+Tip: Verify voltage, polarity, and connector compatibility before connecting.
+
+Name: 2m Distance Sensor
+Type: Sensors
+Summary: Time-of-flight distance sensor for measuring distance to nearby objects.
+Price: 31.50 USD
+Serial: REV-31-1505
+Stl: files/2m-distance-sensor.stl
+Popular: yes
+Image: images/2m-distance-sensor.png
+Spec: Listed sensing range = up to 2m
+Spec: VL53L0X time-of-flight sensor
+Use: Measure the robot environment or detect a mechanism state.
+Tip: Mount securely and test sensor readings before finalizing placement.
+
+Name: SPARKmini Motor Controller
+Type: Electronics
+Summary: Motor controller for driving a compatible DC motor.
+Price: 35.00 USD
+Serial: REV-31-1230
+Stl: files/sparkmini-motor-controller.stl
+Popular: no
+Image: images/sparkmini-motor-controller.png
+Spec: SPARKmini motor controller
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: Punch Tube - 1m
+Type: Structure
+Summary: Tubular structural stock for building robot frames and mechanisms.
+Price: 12.50 USD
+Serial: REV-41-1453
+Stl: files/punch-tube-1m.stl
+Popular: no
+Image: images/punch-tube-1m.png
+Spec: 1m length
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: Blinkin LED Driver
+Type: Electronics
+Summary: Controller module for operating compatible LED strips and lighting patterns.
+Price: 49.68 USD
+Serial: REV-11-1105
+Stl: files/blinkin-led-driver.stl
+Popular: no
+Image: images/blinkin-led-driver.png
+Spec: REV Blinkin LED Driver
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: 20:1 Hex Gearbox & Pinion
+Type: Gearboxes
+Summary: 20:1 reduction gearbox and pinion assembly for compatible motors.
+Price: 17.00 USD
+Serial: REV-41-1064
+Stl: files/20-1-hex-gearbox-pinion.stl
+Popular: no
+Image: images/20-1-hex-gearbox-pinion.png
+Spec: Gear reduction = 20:1
+Spec: 5mm hex output
+Use: Change motor output speed, torque, or direction.
+Tip: Verify the mounting pattern and output-shaft interface before installation.
+
+Name: Metric Step Drill
+Type: Tools
+Summary: Step drill bit for making or enlarging holes in sheet materials.
+Price: 9.75 USD
+Serial: REV-49-1455
+Stl: files/metric-step-drill.stl
+Popular: no
+Image: images/metric-step-drill.png
+Spec: High-speed steel
+Spec: 1/4in hex shank
+Spec: Maximum stated material thickness = 3mm
+Use: Assemble, adjust, or fabricate robot components.
+Tip: Use the correctly sized tool and keep it aligned with the fastener.
+
+Name: XT30 Extension Cables
+Type: Cables & Connectors
+Summary: Extension cables for extending compatible XT30 power connections.
+Price: 9.25-10.50 USD
+Serial: REV-31-1392-PK2 or REV-31-1394-PK2
+Stl: files/xt30-extension-cables.stl
+Popular: no
+Image: images/xt30-extension-cables.png
+Spec: Keyed, locking XT30 extension cables with one male and one female connector
+Spec: Length options = 30cm and 50cm; sold in 2-packs
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: JST VH 2-pin Motor Cables
+Type: Cables & Connectors
+Summary: Two-pin JST VH cables for connecting compatible motor power leads.
+Price: 9.75-22.25 USD
+Serial: REV-31-1412-PK4, REV-31-1413-PK4, REV-31-1526-PK4
+Stl: files/jst-vh-2-pin-motor-cables.stl
+Popular: no
+Image: images/jst-vh-2-pin-motor-cables.png
+Spec: Keyed, locking 2-pin JST VH cables for Control Hub motor-power connections
+Spec: Length options = 30cm, 50cm, and 100cm; sold in 4-packs
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: JST PH 4-pin Sensor Cables
+Type: Cables & Connectors
+Summary: Four-pin JST PH cables for connecting compatible sensors.
+Price: 7.75-14.75 USD
+Serial: REV-31-1407-PK4, REV-31-1408-PK4, REV-31-1409-PK4
+Stl: files/jst-ph-4-pin-sensor-cables.stl
+Popular: no
+Image: images/jst-ph-4-pin-sensor-cables.png
+Spec: Keyed, locking 4-pin JST PH cables for encoder, digital, analog, and I2C connections
+Spec: Length options = 30cm, 50cm, and 100cm; sold in 4-packs
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: Switch Cable and Bracket
+Type: Power
+Summary: Cable and mounting bracket for a robot power switch.
+Price: 13.00 USD
+Serial: REV-31-1387
+Stl: files/switch-cable-and-bracket.stl
+Popular: no
+Image: images/switch-cable-and-bracket.png
+Spec: Power switch assembly with mounting bracket; installs between the battery and Control Hub or Expansion Hub
+Spec: Rated for more than 20A with a 12V battery; male XT30 and female XT30 terminals
+Spec: Panel-mount opening = 27.5mm x 10.6mm
+Use: Supply, switch, or distribute electrical power to robot components.
+Tip: Verify voltage, polarity, and connector compatibility before connecting.
+
+Name: Anderson to JST VH Cable - 12 cm - 4 Pack
+Type: Cables & Connectors
+Summary: Adapter cable connecting an Anderson-style connector to JST VH.
+Price: 25.00 USD
+Serial: REV-31-1381-PK4
+Stl: files/anderson-to-jst-vh-cable-12-cm-4-pack.stl
+Popular: no
+Image: images/anderson-to-jst-vh-cable-12-cm-4-pack.png
+Spec: 12cm length
+Spec: Pack of 4
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: Sensor Splitter Cable - 2 Pack
+Type: Cables & Connectors
+Summary: Splitter cables for connecting compatible sensor devices to a shared connection.
+Price: 6.00 USD
+Serial: REV-31-1386-PK2
+Stl: files/sensor-splitter-cable-2-pack.stl
+Popular: no
+Image: images/sensor-splitter-cable-2-pack.png
+Spec: Pack of 2
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: XT30 Connectors - 5 Pairs
+Type: Cables & Connectors
+Summary: Male/female XT30 connector pairs for robot power wiring.
+Price: 12.50 USD
+Serial: REV-31-1399-PK5
+Stl: files/xt30-connectors-5-pairs.stl
+Popular: no
+Image: images/xt30-connectors-5-pairs.png
+Spec: 5 pairs
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: Sensor Cable Adapter for Level Converter
+Type: Cables & Connectors
+Summary: Adapter cable for connecting a sensor cable to a compatible logic-level converter.
+Price: 2.00 USD
+Serial: REV-31-1384
+Stl: files/sensor-cable-adapter-for-level-converter.stl
+Popular: no
+Image: images/sensor-cable-adapter-for-level-converter.png
+Spec: Crossover cable that changes the pinout of older Modern Robotics I2C sensors for use with the REV Logic Level Converter
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: Touch Sensor
+Type: Sensors
+Summary: Digital touch switch sensor for detecting physical contact or a pressed state.
+Price: 8.75 USD
+Serial: REV-31-1425
+Stl: files/touch-sensor.stl
+Popular: no
+Image: images/touch-sensor.png
+Spec: Digital button/limit sensor; when pressed, its output changes from the default high state to low
+Spec: Connects through a 4-pin JST PH sensor cable; REV includes a cable with the sensor
+Use: Measure the robot environment or detect a mechanism state.
+Tip: Mount securely and test sensor readings before finalizing placement.
+
+Name: Logic Level Converter
+Type: Electronics
+Summary: Interface board for translating digital signal voltage levels between compatible devices.
+Price: 7.75 USD
+Serial: REV-31-1389
+Stl: files/logic-level-converter.stl
+Popular: no
+Image: images/logic-level-converter.png
+Spec: Converts 3.3V signal logic to 5V and uses MOSFETs for bidirectional signal communication, including I2C
+Spec: Includes a 4-pin JST PH cable; the older Modern Robotics sensor adapter is an optional add-on
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: Zip Ties - Black - 160mm - 50 Pack
+Type: Cables & Connectors
+Summary: Nylon cable ties for securing wires and small components.
+Price: 5.00 USD
+Serial: REV-41-1161-PK50
+Stl: files/zip-ties-black-160mm-50-pack.stl
+Popular: no
+Image: images/zip-ties-black-160mm-50-pack.png
+Spec: 160mm length
+Spec: 18lb tensile strength
+Spec: Pack of 50
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: Hook and Loop Fastener - 13.5mm x 2m
+Type: Cables & Connectors
+Summary: Reusable double-sided hook-and-loop tape for securing wires and components.
+Price: 7.75 USD
+Serial: REV-41-1373
+Stl: files/hook-and-loop-fastener-13-5mm-x-2m.stl
+Popular: no
+Image: images/hook-and-loop-fastener-13-5mm-x-2m.png
+Spec: 13.5mm width
+Spec: 2m length
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: Barb for Polyurethane Hollow Belt - 8 Pack
+Type: Motion Components
+Summary: Barbed connectors used to join hollow polyurethane belt ends.
+Price: 8.25 USD
+Serial: REV-41-1165-PK8
+Stl: files/barb-for-polyurethane-hollow-belt-8-pack.stl
+Popular: no
+Image: images/barb-for-polyurethane-hollow-belt-8-pack.png
+Spec: Pack of 8
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: Polyurethane Round Belt - 6mm - 6ft
+Type: Motion Components
+Summary: Hollow polyurethane round belting for conveyor and intake mechanisms.
+Price: 9.25 USD
+Serial: REV-41-1164
+Stl: files/polyurethane-round-belt-6mm-6ft.stl
+Popular: no
+Image: images/polyurethane-round-belt-6mm-6ft.png
+Spec: 6mm diameter
+Spec: 6ft length
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: Surgical Tubing - 3mm
+Type: Materials
+Summary: Stretchy tubing used in compliant intake, roller, and game-piece handling mechanisms.
+Price: 7.75 USD
+Serial: REV-41-1163
+Stl: files/surgical-tubing-3mm.stl
+Popular: no
+Image: images/surgical-tubing-3mm.png
+Spec: 3mm size
+Spec: Latex rubber per product description
+Use: Fabricate custom robot parts or flexible mechanisms.
+Tip: Measure the required dimensions before cutting or machining.
+
+Name: Potentiometer
+Type: Sensors
+Summary: Analog rotary position sensor for measuring an adjustable angle.
+Price: 15.25 USD
+Serial: REV-31-1155
+Stl: files/potentiometer.stl
+Popular: no
+Image: images/potentiometer.png
+Spec: 10k ohm
+Spec: 270-degree range of motion
+Use: Measure the robot environment or detect a mechanism state.
+Tip: Mount securely and test sensor readings before finalizing placement.
+
+Name: REV Robotics Expansion Hub
+Type: Electronics
+Summary: Robot electronics module that provides motor, servo, and sensor interfaces and communicates with a robot controller.
+Price: 275.00 USD
+Serial: REV-31-1153
+Stl: files/rev-robotics-expansion-hub.stl
+Popular: no
+Image: images/rev-robotics-expansion-hub.png
+Spec: REV Expansion Hub
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: Servo Power Module
+Type: Power
+Summary: Power injector that supplies external power to compatible high-power servos.
+Price: 57.50 USD
+Serial: REV-11-1144
+Stl: files/servo-power-module.stl
+Popular: no
+Image: images/servo-power-module.png
+Spec: 6V output
+Spec: 90W power rating stated by REV
+Use: Supply, switch, or distribute electrical power to robot components.
+Tip: Verify voltage, polarity, and connector compatibility before connecting.
+
+Name: 40:1 Hex Gearbox & Pinion
+Type: Gearboxes
+Summary: 40:1 reduction gearbox and pinion for compatible 550-class motors.
+Price: 17.00 USD
+Serial: REV-41-1065
+Stl: files/40-1-hex-gearbox-pinion.stl
+Popular: no
+Image: images/40-1-hex-gearbox-pinion.png
+Spec: Gear reduction = 40:1
+Spec: 5mm hex output
+Use: Change motor output speed, torque, or direction.
+Tip: Verify the mounting pattern and output-shaft interface before installation.
+
+Name: Small Pulley Bearings - 10 Pack
+Type: Bearings & Mounts
+Summary: V-groove pulley bearings used in string-driven linear motion systems.
+Price: 13.50 USD
+Serial: REV-41-1368-PK10
+Stl: files/small-pulley-bearings-10-pack.stl
+Popular: no
+Image: images/small-pulley-bearings-10-pack.png
+Spec: Pack of 10
+Spec: Fits an M3 x 16mm hex cap screw per REV description
+Use: Support shafts and rotating components in robot mechanisms.
+Tip: Keep the shaft aligned and avoid forcing it through the bearing.
+
+Name: "#25 Roller Chain - 10 ft"
+Type: Motion Components
+Summary: Roller chain for use with #25 sprockets.
+Price: 19.00 USD
+Serial: REV-41-1365
+Stl: files/25-roller-chain-10-ft.stl
+Popular: yes
+Image: images/25-roller-chain-10-ft.png
+Spec: "#25 chain"
+Spec: 10ft length
+Spec: Package includes one connecting link
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: "#25 Connecting Links - 5 Pack"
+Type: Motion Components
+Summary: Connecting links for joining #25 roller chain ends.
+Price: 6.00 USD
+Serial: REV-41-1366-PK5
+Stl: files/25-connecting-links-5-pack.stl
+Popular: no
+Image: images/25-connecting-links-5-pack.png
+Spec: "#25 chain"
+Spec: 0.25in pitch
+Spec: Steel
+Spec: Pack of 5
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: 5.5mm Nut Driver
+Type: Tools
+Summary: Nut driver for tightening and loosening M3 hex nuts and cap screws.
+Price: 8.25 USD
+Serial: REV-41-1119
+Stl: files/5-5mm-nut-driver.stl
+Popular: no
+Image: images/5-5mm-nut-driver.png
+Spec: 5.5mm socket
+Spec: 15.8mm socket depth
+Use: Assemble, adjust, or fabricate robot components.
+Tip: Use the correctly sized tool and keep it aligned with the fastener.
+
+Name: 12V Slim Battery
+Type: Power
+Summary: Low-profile battery pack for powering an FTC robot.
+Price: 60.00 USD
+Serial: REV-31-1302
+Stl: files/12v-slim-battery.stl
+Popular: yes
+Image: images/12v-slim-battery.png
+Spec: 12V nominal
+Spec: 3000mAh
+Spec: 10-cell pack
+Spec: XT30 female connector
+Spec: Inline replaceable 20A ATM fuse
+Use: Supply, switch, or distribute electrical power to robot components.
+Tip: Verify voltage, polarity, and connector compatibility before connecting.
+
+Name: Servo Gear Adapter - 4 Pack
+Type: Servos & Servo Accessories
+Summary: Plastic gear adapters that mount to compatible 25T servo output splines.
+Price: 6.00 USD
+Serial: REV-41-1364-PK4
+Stl: files/servo-gear-adapter-4-pack.stl
+Popular: no
+Image: images/servo-gear-adapter-4-pack.png
+Spec: 15-tooth plastic gear
+Spec: For 25T servo output
+Spec: Pack of 4
+Use: Create controlled movement or adapt a servo output.
+Tip: Center the servo before attaching or aligning the output accessory.
+
+Name: Servo Shaft Adapter - 4 Pack
+Type: Servos & Servo Accessories
+Summary: Adapter that lets a compatible servo drive a 5mm hex shaft.
+Price: 6.00 USD
+Serial: REV-41-1328-PK4
+Stl: files/servo-shaft-adapter-4-pack.stl
+Popular: no
+Image: images/servo-shaft-adapter-4-pack.png
+Spec: For 25T servo output spline
+Spec: Pack of 4
+Use: Create controlled movement or adapt a servo output.
+Tip: Center the servo before attaching or aligning the output accessory.
+
+Name: End Cap Bearing - 8 Pack
+Type: Bearings & Mounts
+Summary: Bearing insert for supporting a 5mm hex shaft at the end of REV DUO 15mm extrusion.
+Price: 6.75 USD
+Serial: REV-41-1322-PK8
+Stl: files/end-cap-bearing-8-pack.stl
+Popular: no
+Image: images/end-cap-bearing-8-pack.png
+Spec: 5mm hex shaft support
+Spec: Pack of 8
+Use: Support shafts and rotating components in robot mechanisms.
+Tip: Keep the shaft aligned and avoid forcing it through the bearing.
+
+Name: HD Hex Motor No Gearbox
+Type: Motors
+Summary: DC motor from the REV HD Hex family, supplied without a gearbox.
+Price: 22.00 USD
+Serial: REV-41-1291
+Stl: files/hd-hex-motor-no-gearbox.stl
+Popular: no
+Image: images/hd-hex-motor-no-gearbox.png
+Spec: Integrated encoder according to REV product description
+Spec: 5mm hex gearbox options are available separately
+Use: Drive wheels or other robot mechanisms.
+Tip: Secure the motor and check shaft alignment before applying power.
+
+Name: Through Bore Encoder V1
+Type: Sensors
+Summary: Rotary encoder for measuring relative and absolute shaft position.
+Price: 48.00 USD
+Serial: REV-11-1271
+Stl: files/through-bore-encoder-v1.stl
+Popular: no
+Image: images/through-bore-encoder-v1.png
+Spec: Through-bore rotary encoder
+Spec: Measures relative and absolute position per REV description
+Use: Measure the robot environment or detect a mechanism state.
+Tip: Mount securely and test sensor readings before finalizing placement.
+
+Name: 8mm x 12mm x 3.5mm Flanged Bearing - 10 Pack
+Type: Bearings & Mounts
+Summary: Flanged bearing used with the REV bearing insert to support a 5mm hex shaft.
+Price: 18.50 USD
+Serial: REV-49-1559-PK10
+Stl: files/8mm-x-12mm-x-3-5mm-flanged-bearing-10-pack.stl
+Popular: no
+Image: images/8mm-x-12mm-x-3-5mm-flanged-bearing-10-pack.png
+Spec: 8mm inner/nominal bore dimension as stated in product name
+Spec: 12mm outer diameter
+Spec: 3.5mm width
+Spec: Pack of 10
+Use: Support shafts and rotating components in robot mechanisms.
+Tip: Keep the shaft aligned and avoid forcing it through the bearing.
+
+Name: Core Hex Motor
+Type: Motors
+Summary: Compact motor compatible with the REV DUO build system, with a right-angle orientation and female output shaft.
+Price: 32.00 USD
+Serial: REV-41-1300
+Stl: files/core-hex-motor.stl
+Popular: yes
+Image: images/core-hex-motor.png
+Spec: Right-angle motor orientation
+Spec: Female output shaft accepts compatible 5mm hex shaft inserts
+Use: Drive wheels or other robot mechanisms.
+Tip: Secure the motor and check shaft alignment before applying power.
+
+Name: M3 Ball Joint Rod Ends
+Type: Motion Components
+Summary: Rod-end joints used to create pivoting linkages and adjustable mechanical connections.
+Price: 13.50 USD
+Serial: REV-49-1560-PK4 or REV-49-1561-PK4
+Stl: files/m3-ball-joint-rod-ends.stl
+Popular: no
+Image: images/m3-ball-joint-rod-ends.png
+Spec: REV DUO-compatible male and female M3 ball-joint rod ends for pivoting linkages
+Spec: Ball-hole diameter = M3 clearance; sold in 4-packs
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: Allen Wrench Pack
+Type: Tools
+Summary: Set of hex keys for assembling REV hardware.
+Price: 7.75 USD
+Serial: REV-45-1882
+Stl: files/allen-wrench-pack.stl
+Popular: no
+Image: images/allen-wrench-pack.png
+Spec: Kit includes 1.5mm, 2mm, and 2.5mm Allen wrenches; two of each size are listed in the contents
+Use: Assemble, adjust, or fabricate robot components.
+Tip: Use the correctly sized tool and keep it aligned with the fastener.
+
+Name: UltraPlanetary Female 5mm Hex Output V2
+Type: Accessories
+Summary: Female 5mm hex output adapter for the REV UltraPlanetary gearbox.
+Price: 18.50 USD
+Serial: REV-41-1615
+Stl: files/ultraplanetary-female-5mm-hex-output-v2.stl
+Popular: no
+Image: images/ultraplanetary-female-5mm-hex-output-v2.png
+Spec: Female 5mm hex output
+Spec: Version 2
+Use: Adapt or support compatible robot mechanisms.
+Tip: Confirm compatibility with the specific REV component before installation.
+
+Name: Aluminum Servo Shaft Adapter
+Type: Servos & Servo Accessories
+Summary: Aluminum adapter for transferring servo output to a compatible shaft interface.
+Price: 8.75 USD
+Serial: REV-41-1558
+Stl: files/aluminum-servo-shaft-adapter.stl
+Popular: no
+Image: images/aluminum-servo-shaft-adapter.png
+Spec: Material = 6061 aluminum; compatible with 25T servo splines
+Spec: Output interface = 5mm hex; internal hex depth: 11mm
+Use: Create controlled movement or adapt a servo output.
+Tip: Center the servo before attaching or aligning the output accessory.
+
+Name: 5V Addressable LED Strip - 1m
+Type: Electronics
+Summary: Addressable RGB LED strip for robot status lighting and effects.
+Price: 26.00 USD
+Serial: REV-11-1198
+Stl: files/5v-addressable-led-strip-1m.stl
+Popular: no
+Image: images/5v-addressable-led-strip-1m.png
+Spec: 5V
+Spec: 1m length
+Spec: WS2812B RGB LEDs
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: 12V RGB LED Strip - 5m
+Type: Electronics
+Summary: RGB LED strip for robot lighting.
+Price: 28.75 USD
+Serial: REV-11-1197
+Stl: files/12v-rgb-led-strip-5m.stl
+Popular: no
+Image: images/12v-rgb-led-strip-5m.png
+Spec: 12V
+Spec: 5m length
+Use: Provide robot control, communication, or electronic input and output.
+Tip: Check port and cable compatibility before wiring.
+
+Name: Magnetic Limit Switch
+Type: Sensors
+Summary: Hall-effect switch that detects a nearby magnet and can be used as a position limit sensor.
+Price: 17.50 USD
+Serial: REV-31-1462
+Stl: files/magnetic-limit-switch.stl
+Popular: no
+Image: images/magnetic-limit-switch.png
+Spec: Three-sided magnetic sensing per REV description
+Use: Measure the robot environment or detect a mechanism state.
+Tip: Mount securely and test sensor readings before finalizing placement.
+
+Name: SRS Programmer
+Type: Tools
+Summary: Programming interface for configuring compatible REV Smart Robot Servos.
+Price: 25.00 USD
+Serial: REV-31-1108
+Stl: files/srs-programmer.stl
+Popular: no
+Image: images/srs-programmer.png
+Spec: For REV Smart Robot Servos
+Use: Assemble, adjust, or fabricate robot components.
+Tip: Use the correctly sized tool and keep it aligned with the fastener.
+
+Name: HD Hex Motor 40:1 Spur Gearbox
+Type: Motors & Gearboxes
+Summary: HD Hex motor assembly with an integrated 40:1 spur gearbox.
+Price: 34.50 USD
+Serial: REV-41-1301
+Stl: files/hd-hex-motor-40-1-spur-gearbox.stl
+Popular: yes
+Image: images/hd-hex-motor-40-1-spur-gearbox.png
+Spec: 40:1 spur reduction
+Spec: Integrated encoder according to REV product description
+Use: Drive a wheel or mechanism using the included motor and gearbox.
+Tip: Secure the motor and check shaft alignment before applying power.
+
+Name: 15mm Extrusion Slot Cover - 2m
+Type: Structure
+Summary: Plastic cover strip that fits the slot of REV DUO 15mm extrusion.
+Price: 5.00 USD
+Serial: REV-41-163X
+Stl: files/15mm-extrusion-slot-cover-2m.stl
+Popular: no
+Image: images/15mm-extrusion-slot-cover-2m.png
+Spec: Flexible PVC slot cover for REV DUO 15mm extrusion; 2m length
+Spec: Color options include red, white, blue, yellow, green, black, and orange
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: UltraPlanetary 1/2in Hex Adapter
+Type: Accessories
+Summary: Adapter that provides a 1/2in hex output from a REV UltraPlanetary gearbox.
+Price: 10.50 USD
+Serial: REV-41-1620
+Stl: files/ultraplanetary-1-2in-hex-adapter.stl
+Popular: no
+Image: images/ultraplanetary-1-2in-hex-adapter.png
+Spec: 1/2in hex output
+Use: Adapt or support compatible robot mechanisms.
+Tip: Confirm compatibility with the specific REV component before installation.
+
+Name: Through Bore Encoder Insert Pack
+Type: Sensors
+Summary: Set of interchangeable shaft inserts for the REV Through Bore Encoder.
+Price: 4.00 USD
+Serial: REV-25-1870
+Stl: files/through-bore-encoder-insert-pack.stl
+Popular: no
+Image: images/through-bore-encoder-insert-pack.png
+Spec: Includes 3/8in hex, 5mm hex, and 1/4in round insert options
+Use: Measure the robot environment or detect a mechanism state.
+Tip: Mount securely and test sensor readings before finalizing placement.
+
+Name: Aluminum Double Servo Arm
+Type: Servos & Servo Accessories
+Summary: Double-sided aluminum arm for mounting linkages to a compatible REV Smart Robot Servo.
+Price: 7.75 USD
+Serial: REV-41-1820
+Stl: files/aluminum-double-servo-arm.stl
+Popular: no
+Image: images/aluminum-double-servo-arm.png
+Spec: 6061 aluminum
+Use: Create controlled movement or adapt a servo output.
+Tip: Center the servo before attaching or aligning the output accessory.
+
+Name: UltraPlanetary 550 Motor Plate
+Type: Structure
+Summary: Mounting plate for attaching a 550-class motor to the REV UltraPlanetary system.
+Price: 5.00 USD
+Serial: REV-41-1607
+Stl: files/ultraplanetary-550-motor-plate.stl
+Popular: no
+Image: images/ultraplanetary-550-motor-plate.png
+Spec: Compatible with REV HD Hex Motor, NEO 550, and other 550-class motors per REV description
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: 22 Tooth Plastic Right Angle Rack Gear - 8 Pack
+Type: Motion Components
+Summary: Plastic rack gear for converting rotary gear motion into linear movement.
+Price: 11.00 USD
+Serial: REV-41-1503-PK8
+Stl: files/22-tooth-plastic-right-angle-rack-gear-8-pack.stl
+Popular: no
+Image: images/22-tooth-plastic-right-angle-rack-gear-8-pack.png
+Spec: 22 teeth
+Spec: Right-angle rack profile
+Spec: Pack of 8
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: 90mm Grip Wheel
+Type: Wheels
+Summary: High-traction wheel with a 5mm hex interface for REV DUO drive or mechanism use.
+Price: 7.75 USD
+Serial: REV-41-1267
+Stl: files/90mm-grip-wheel.stl
+Popular: no
+Image: images/90mm-grip-wheel.png
+Spec: 90mm wheel
+Spec: 5mm hex compatible
+Use: Provide traction or controlled movement for the robot.
+Tip: Check the wheel bore and mounting hardware against the axle.
+
+Name: 15mm Metal 12mm Ball Bearing Mount V2 - 4 Pack
+Type: Bearings & Mounts
+Summary: Metal bearing-mount brackets for attaching 12mm ball bearings to REV DUO 15mm extrusion.
+Price: 6.00 USD
+Serial: REV-41-1452-PK4
+Stl: files/15mm-metal-12mm-ball-bearing-mount-v2-4-pack.stl
+Popular: no
+Image: images/15mm-metal-12mm-ball-bearing-mount-v2-4-pack.png
+Spec: Version 2
+Spec: 12mm ball-bearing mount
+Spec: 8mm grid hole pattern
+Spec: Pack of 4
+Use: Support shafts and rotating components in robot mechanisms.
+Tip: Keep the shaft aligned and avoid forcing it through the bearing.
+
+Name: Replacement Gear Set for Smart Robot Servo
+Type: Servos & Servo Accessories
+Summary: Replacement gear set for the earlier REV Smart Robot Servo.
+Price: 13.00 USD
+Serial: REV-41-1168
+Stl: files/replacement-gear-set-for-smart-robot-servo.stl
+Popular: no
+Image: images/replacement-gear-set-for-smart-robot-servo.png
+Spec: For Smart Robot Servo REV-41-1097
+Spec: Not the Smart Robot Servo V2 replacement set
+Use: Create controlled movement or adapt a servo output.
+Tip: Center the servo before attaching or aligning the output accessory.
+
+Name: 5.5mm WERA Nut Driver
+Type: Tools
+Summary: Ergonomic WERA nut driver for M3 hex-head screws and nuts.
+Price: 12.50 USD
+Serial: REV-62-1866
+Stl: files/5-5mm-wera-nut-driver.stl
+Popular: no
+Image: images/5-5mm-wera-nut-driver.png
+Spec: 5.5mm socket
+Spec: For M3 hex-head screws and nuts
+Use: Assemble, adjust, or fabricate robot components.
+Tip: Use the correctly sized tool and keep it aligned with the fastener.
+
+Name: Universal Hex Adapter V2 - 2 Pack
+Type: Motion Components
+Summary: Steel adapter hub for adapting compatible parts to a 5mm hex shaft.
+Price: 8.25 USD
+Serial: REV-41-1833-PK2
+Stl: files/universal-hex-adapter-v2-2-pack.stl
+Popular: no
+Image: images/universal-hex-adapter-v2-2-pack.png
+Spec: Sintered steel
+Spec: Four M3 mounting holes
+Spec: Pack of 2
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: Locking Motion Hub - 2 Pack
+Type: Motion Components
+Summary: Hub that locks a motion-pattern component onto a 5mm hex shaft.
+Price: 5.00 USD
+Serial: REV-41-1719-PK2
+Stl: files/locking-motion-hub-2-pack.stl
+Popular: no
+Image: images/locking-motion-hub-2-pack.png
+Spec: For 5mm hex shaft
+Spec: Pack of 2
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: High Strength Hex Hub - 2 Pack
+Type: Motion Components
+Summary: High-strength hub adapter for connecting compatible components to a hex shaft.
+Price: 6.00 USD
+Serial: REV-41-1147-PK2
+Stl: files/high-strength-hex-hub-2-pack.stl
+Popular: no
+Image: images/high-strength-hex-hub-2-pack.png
+Spec: Pack of 2
+Spec: Replacement for discontinued Hex Hub Adapter REV-41-1146 per REV description
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: GT2 3mm Pitch Pulleys
+Type: Motion Components
+Summary: Timing pulleys for use with matching 3mm-pitch GT2 belts.
+Price: 2.50-7.75 USD
+Serial: REV-41-1668-PK4 or REV-45-182X-PK2
+Stl: files/gt2-3mm-pitch-pulleys.stl
+Popular: no
+Image: images/gt2-3mm-pitch-pulleys.png
+Spec: Pulleys for REV DUO GT2 timing belts; material = POM
+Spec: Options = 12-tooth pulley in a 4-pack and 24, 30, 36, 48, or 60-tooth pulley/insert sets in 2-packs
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: Color Sensor V2
+Type: Sensors
+Summary: Earlier-generation color sensor for detecting color and reflected light.
+Price: 13.50 USD
+Serial: REV-31-1537
+Stl: files/color-sensor-v2.stl
+Popular: no
+Image: images/color-sensor-v2.png
+Spec: Version 2
+Spec: Marked by REV as no longer in production; replaced by Color Sensor V3 (REV-31-1557)
+Use: Measure the robot environment or detect a mechanism state.
+Tip: Mount securely and test sensor readings before finalizing placement.
+
+Name: Blinkin LED Cable Adapter
+Type: Cables & Connectors
+Summary: Cable adapter for connecting the REV Blinkin LED Driver to compatible LED connectors.
+Price: 4.00 USD
+Serial: REV-11-1196
+Stl: files/blinkin-led-cable-adapter.stl
+Popular: no
+Image: images/blinkin-led-cable-adapter.png
+Spec: Converts the Blinkin JST PH 7-pin connection to JST-SM LED connectors per REV description
+Use: Connect compatible electrical devices for power or signal transfer.
+Tip: Match the connector type and pinout before connecting.
+
+Name: Tensioning Bushing - 39mm - 4 Pack
+Type: Motion Components
+Summary: Bushing used with REV DUO U Channel to adjust tension in a chain or belt drive.
+Price: 6.00 USD
+Serial: REV-41-1702-PK4
+Stl: files/tensioning-bushing-39mm-4-pack.stl
+Popular: no
+Image: images/tensioning-bushing-39mm-4-pack.png
+Spec: 39mm length
+Spec: Pack of 4
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: M3 Standoffs
+Type: Hardware
+Summary: Threaded spacers used to separate assemblies or act as linkage members.
+Price: 3.00-12.50 USD
+Serial: REV-41-1489-PK4 or REV-41-149X-PK4
+Stl: files/m3-standoffs.stl
+Popular: no
+Image: images/m3-standoffs.png
+Spec: Black-anodized 6063 aluminum; M3 thread; 10mm thread depth
+Spec: Length options = 15mm, 25mm, 30mm, 40mm, 45mm, 60mm, and 420mm; sold in 4-packs
+Use: Fasten, space, or secure robot components.
+Tip: Confirm thread size and length before fastening parts.
+
+Name: 10 Tooth Metal #25 Sprocket - 4 Pack
+Type: Motion Components
+Summary: Metal sprockets for driving #25 roller chain.
+Price: 12.50 USD
+Serial: REV-41-1716-PK4
+Stl: files/10-tooth-metal-25-sprocket-4-pack.stl
+Popular: no
+Image: images/10-tooth-metal-25-sprocket-4-pack.png
+Spec: 10 teeth
+Spec: "#25 chain compatible"
+Spec: Sintered steel
+Spec: Pack of 4
+Use: Transfer or guide motion between shafts and mechanisms.
+Tip: Check shaft, bore, pitch, and alignment compatibility before assembly.
+
+Name: 5mm Hex to 8mm Round Bearing Insert - 20 Pack
+Type: Bearings & Mounts
+Summary: Insert that adapts a 5mm hex shaft to an 8mm round bearing interface.
+Price: 11.00 USD
+Serial: REV-41-1528-PK20
+Stl: files/5mm-hex-to-8mm-round-bearing-insert-20-pack.stl
+Popular: no
+Image: images/5mm-hex-to-8mm-round-bearing-insert-20-pack.png
+Spec: For use with REV-49-1559 flanged bearing
+Spec: Pack of 20
+Use: Support shafts and rotating components in robot mechanisms.
+Tip: Keep the shaft aligned and avoid forcing it through the bearing.
+
+Name: U Channel Endcap - 4 Pack
+Type: Structure
+Summary: Endcap that spans a U Channel, adds mounting holes, and can reinforce the channel.
+Price: 21.75 USD
+Serial: REV-41-1687-PK4
+Stl: files/u-channel-endcap-4-pack.stl
+Popular: no
+Image: images/u-channel-endcap-4-pack.png
+Spec: Pack of 4
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: HD Hex Spacers
+Type: Accessories
+Summary: Spacers for mounting or adapting REV HD Hex motor and gearbox assemblies.
+Price: 3.00 USD
+Serial: REV-41-1667-PK2 or REV-41-1648-PK2
+Stl: files/hd-hex-spacers.stl
+Popular: no
+Image: images/hd-hex-spacers.png
+Spec: ABS spacers for mounting HD Hex motors with planetary or spur gearboxes to the REV DUO Motion Pattern
+Spec: Options = planetary facemount spacer and spur gearbox spacer V2; sold in 2-packs
+Use: Adapt or support compatible robot mechanisms.
+Tip: Confirm compatibility with the specific REV component before installation.
+
+Name: DUO L Beams
+Type: Structure
+Summary: L-shaped beams for compact supports and structural connections in the REV DUO system.
+Price: 2.50-15.25 USD
+Serial: REV-41-170X-PK2
+Stl: files/duo-l-beams.stl
+Popular: no
+Image: images/duo-l-beams.png
+Spec: REV DUO structural beams; 6063-T6 aluminum; 11.5mm x 11.5mm profile; 3mm thick
+Spec: Lengths vary from 24mm to 504mm; 8mm hole pattern
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: DUO Flat Beams
+Type: Structure
+Summary: Flat beams for lightweight supports and structural connections in the REV DUO system.
+Price: 2.50-9.75 USD
+Serial: REV-41-169X-PK2
+Stl: files/duo-flat-beams.stl
+Popular: no
+Image: images/duo-flat-beams.png
+Spec: REV DUO structural beams; 6063 aluminum; 8mm wide x 3mm thick
+Spec: Lengths vary from 40mm to 504mm; 8mm hole pattern
+Use: Build the robot frame and mount mechanisms.
+Tip: Check dimensions and hole alignment before drilling or fastening.
+
+Name: M3 x 10mm Nylon Patch Set Screw - 10 Pack
+Type: Hardware
+Summary: Set screws with a pre-applied nylon patch to help resist loosening from vibration.
+Price: 6.00 USD
+Serial: REV-41-1712-PK10
+Stl: files/m3-x-10mm-nylon-patch-set-screw-10-pack.stl
+Popular: no
+Image: images/m3-x-10mm-nylon-patch-set-screw-10-pack.png
+Spec: M3 x 10mm
+Spec: Pack of 10
+Use: Fasten, space, or secure robot components.
+Tip: Confirm thread size and length before fastening parts.
+
+Name: M3 Hex Cap Screws
+Type: Hardware
+Summary: Metric hex-cap screws for fastening REV DUO components.
+Price: 10.50-18.00 USD
+Serial: REV-41-1713-PK100, REV-41-1359-PK100, REV-41-1123-PK100, REV-41-1360-PK100, REV-41-1124-PK100, REV-41-1715-PK100, REV-41-1125-PK50
+Stl: files/m3-hex-cap-screws.stl
+Popular: no
+Image: images/m3-hex-cap-screws.png
+Spec: Zinc-plated steel; M3 x 0.5 thread; 5.5mm hex head, 2mm head height
+Spec: Lengths offered = 6, 8, 10, 16, 20, 25, and 35mm; pack sizes vary by length
+Use: Fasten, space, or secure robot components.
+Tip: Confirm thread size and length before fastening parts.
 
 [goBILDA]
 
